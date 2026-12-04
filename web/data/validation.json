@@ -1,21 +1,21 @@
 {
  "kind": "validation_summary",
- "generated": "2026-12-02",
+ "generated": "2026-12-04",
  "months_through": "2026-11",
  "n_months_total": 503,
  "n_economies": 43,
  "sample_start": "2020-01",
  "t1": {
-  "cross_sectional_mean": 0.148,
+  "cross_sectional_mean": 0.169,
   "n_months": 83,
-  "pooled_pearson": 0.451,
-  "pooled_spearman": 0.476,
+  "pooled_pearson": 0.463,
+  "pooled_spearman": 0.502,
   "per_channel": {
-   "trade": 0.148,
-   "va": 0.087,
-   "energy": 0.258,
-   "crm": 0.178,
-   "choke": 0.193
+   "trade": 0.169,
+   "va": 0.104,
+   "energy": 0.275,
+   "crm": 0.199,
+   "choke": 0.183
   }
  },
  "t2": {
@@ -23,22 +23,22 @@
    [
     "crm",
     "trade",
-    0.918
+    0.919
    ],
    [
     "trade",
     "va",
-    0.934
+    0.935
    ]
   ],
-  "mean_offdiagonal": 0.599,
+  "mean_offdiagonal": 0.6,
   "distinguishable_channels": 3
  },
  "t4": {
-  "residual_share": 0.139,
-  "month_share": 0.773,
-  "economy_share": 0.087,
-  "ranking_mobility": 0.516,
+  "residual_share": 0.138,
+  "month_share": 0.775,
+  "economy_share": 0.086,
+  "ranking_mobility": 0.515,
   "choke_ranking_mobility": 0.964
  },
  "anachronistic": {

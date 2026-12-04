@@ -1,5 +1,5 @@
 Intensity index - validation report
-generated 2026-12-02
+generated 2026-12-04
 months 1985-01 to 2026-11, 43 economies, channels: choke, crm, energy, trade, va
 own-GPR panel through 2026-11, the source 03 built Intensity from (fresher of gpr_country_monthly.csv and web/data/gpr.json), so T1 and T4 share one sample
 benchmark years 2019, 2021, 2023 (trade_weights.csv); weights properly lagged from 2020-01; T1/T2/T4 Sample A use months >= 2020-01
@@ -12,18 +12,18 @@ T1  DISCRIMINANT VALIDITY - is Intensity just re-plotting GPR?
 ========================================================================
   Sample: months >= 2020-01, the first properly lagged vintage. Earlier
   months use contemporaneous or anachronistic weights and are excluded.
-  Pooled Pearson  own-GPR vs Intensity :  0.451
-  Pooled Spearman own-GPR vs Intensity :  0.476
-  Cross-sectional Spearman, mean       :  0.148   (min -0.42, max  0.68, n=83 months)
+  Pooled Pearson  own-GPR vs Intensity :  0.463
+  Pooled Spearman own-GPR vs Intensity :  0.502
+  Cross-sectional Spearman, mean       :  0.169   (min -0.35, max  0.68, n=83 months)
   (headline: trade channel, gross basis)
 
   Per channel - own GPR (rebased) vs the channel's rebased value:
   channel  pooled Pearson  pooled Spearman  x-sect Spearman mean  (min, max, n months)
-  trade             0.451            0.476                 0.148  (-0.42,  0.68, n=83)
-  va                0.444            0.467                 0.087  (-0.41,  0.59, n=83)
-  energy            0.445            0.517                 0.258  (-0.33,  0.73, n=83)
-  crm               0.472            0.482                 0.178  (-0.27,  0.73, n=83)
-  choke             0.430            0.341                 0.193  (-0.48,  0.45, n=83)
+  trade             0.463            0.502                 0.169  (-0.35,  0.68, n=83)
+  va                0.452            0.486                 0.104  (-0.38,  0.59, n=83)
+  energy            0.455            0.540                 0.275  (-0.29,  0.73, n=83)
+  crm               0.482            0.506                 0.199  (-0.24,  0.73, n=83)
+  choke             0.428            0.342                 0.183  (-0.48,  0.45, n=83)
 
   Interpretation: values near +1 would mean the exposure weighting is
   redundant. Values near 0 mean Intensity ranks economies differently
@@ -39,14 +39,14 @@ T2  CHANNEL DISCRIMINATION - are the sliders decorative?
   Spearman over economy-months, rebased values.
 channel  choke    crm  energy  trade     va
 channel                                    
-choke    1.000  0.265   0.197  0.215  0.283
-crm      0.265  1.000   0.744  0.918  0.895
-energy   0.197  0.744   1.000  0.776  0.762
-trade    0.215  0.918   0.776  1.000  0.934
-va       0.283  0.895   0.762  0.934  1.000
+choke    1.000  0.266   0.198  0.219  0.284
+crm      0.266  1.000   0.743  0.919  0.895
+energy   0.198  0.743   1.000  0.775  0.762
+trade    0.219  0.919   0.775  1.000  0.935
+va       0.284  0.895   0.762  0.935  1.000
 
-  Mean off-diagonal Spearman:  0.599
-  Pairs above 0.9: crm-trade 0.918, trade-va 0.934
+  Mean off-diagonal Spearman:  0.600
+  Pairs above 0.9: crm-trade 0.919, trade-va 0.935
   Distinguishable channels at that threshold: 3 - crm/trade/va; choke; energy
   choke vs the other channels: 0.20-0.28
   energy vs the other channels: 0.20-0.78
@@ -125,13 +125,13 @@ T4  STATIC STRUCTURE OR TIME SERIES? - two-way fixed effects
 
   Sample A: months >= 2020-01 (first properly lagged vintage)
   series                   N    T  economy   month    both  residual   rank(t, t-12) mean (min, max, n)
-  Intensity (default mix)  42   83    0.087   0.773   0.861     0.139   0.516 (-0.47, 0.93, n=71)
-  trade                   42   83    0.079   0.814   0.892     0.108   0.483 (-0.51, 0.93, n=71)
-  va                      42   83    0.013   0.936   0.949     0.051   0.326 (-0.75, 0.95, n=71)
-  energy                  42   83    0.237   0.502   0.739     0.261   0.706 (0.15, 0.95, n=71)
-  crm                     42   83    0.071   0.754   0.825     0.175   0.402 (-0.45, 0.82, n=71)
+  Intensity (default mix)  42   83    0.086   0.775   0.862     0.138   0.515 (-0.47, 0.93, n=71)
+  trade                   42   83    0.078   0.816   0.894     0.106   0.481 (-0.51, 0.93, n=71)
+  va                      42   83    0.013   0.936   0.949     0.051   0.325 (-0.75, 0.95, n=71)
+  energy                  42   83    0.238   0.502   0.740     0.260   0.706 (0.15, 0.95, n=71)
+  crm                     42   83    0.071   0.754   0.826     0.174   0.404 (-0.45, 0.80, n=71)
   choke                   42   83    0.591   0.243   0.835     0.165   0.964 (0.88, 1.00, n=71)
-  robustness, default mix in log10 (N=42, 0 economies with a non-positive value dropped): economy 0.106, month 0.797, residual 0.096
+  robustness, default mix in log10 (N=42, 0 economies with a non-positive value dropped): economy 0.106, month 0.799, residual 0.095
 
   Sample B: full sample 1985-01 to 2026-11
   CAVEAT: weights are anachronistic or contemporaneous through 2019-12
@@ -139,13 +139,13 @@ T4  STATIC STRUCTURE OR TIME SERIES? - two-way fixed effects
   'who would be exposed given the earliest benchmark structure', so month
   effects here mix world risk with a frozen 2019 dependency map.
   series                   N    T  economy   month    both  residual   rank(t, t-12) mean (min, max, n)
-  Intensity (default mix)  42  503    0.042   0.849   0.891     0.109   0.594 (-0.47, 0.95, n=491)
-  trade                   42  503    0.043   0.870   0.913     0.087   0.574 (-0.51, 0.97, n=491)
-  va                      42  503    0.008   0.954   0.963     0.037   0.495 (-0.75, 0.96, n=491)
+  Intensity (default mix)  42  503    0.041   0.850   0.891     0.109   0.594 (-0.47, 0.95, n=491)
+  trade                   42  503    0.043   0.870   0.914     0.086   0.574 (-0.51, 0.97, n=491)
+  va                      42  503    0.008   0.955   0.963     0.037   0.495 (-0.75, 0.96, n=491)
   energy                  42  503    0.140   0.618   0.758     0.242   0.737 (-0.10, 0.96, n=491)
-  crm                     42  503    0.057   0.767   0.824     0.176   0.547 (-0.45, 0.96, n=491)
+  crm                     42  503    0.057   0.768   0.825     0.175   0.547 (-0.45, 0.96, n=491)
   choke                   42  503    0.386   0.385   0.771     0.229   0.955 (0.79, 1.00, n=491)
-  robustness, default mix in log10 (N=42, 0 economies with a non-positive value dropped): economy 0.078, month 0.833, residual 0.088
+  robustness, default mix in log10 (N=42, 0 economies with a non-positive value dropped): economy 0.078, month 0.834, residual 0.088
 
   Interpretation: a residual share near zero means Intensity is a fixed
   dependency structure recoloured by a global factor - the cross-section
@@ -155,5 +155,5 @@ T4  STATIC STRUCTURE OR TIME SERIES? - two-way fixed effects
   economy-specific month-to-month variation. Ranking mobility above
   0.90 means the cross-sectional ranking barely moves within a year.
 
-  Verdict (Sample A, default mix): residual 0.139 -> partly dynamic: most variance is economy structure plus a common month factor, but a material share is economy-specific movement.
-  Ranking mobility 0.516 -> the ranking does move within a year.
+  Verdict (Sample A, default mix): residual 0.138 -> partly dynamic: most variance is economy structure plus a common month factor, but a material share is economy-specific movement.
+  Ranking mobility 0.515 -> the ranking does move within a year.
